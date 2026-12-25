@@ -1,4 +1,4 @@
-![Линза](docs/header.svg)
+![Линза / Lens — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
 
 # Линза
 
